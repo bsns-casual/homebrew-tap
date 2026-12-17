@@ -1,8 +1,8 @@
 class ClaudeUsage < Formula
   desc "See how full each 5-hour Claude cycle got, day by day"
   homepage "https://github.com/bsns-casual/claude-usage"
-  url "https://github.com/bsns-casual/claude-usage/releases/download/v1.0.0/claude-usage-1.0.0.tar.gz"
-  sha256 "378d8f444d696c89f54b2a6fd99689b361c22f623547c5211178549f6db43254"
+  url "https://github.com/bsns-casual/claude-usage/releases/download/v1.1.0/claude-usage-1.1.0.tar.gz"
+  sha256 "cff2d55dcd4ff309fddc5b36ceec108dc0a51bf28483da2054f25843a9b42d60"
   license "GPL-3.0-or-later"
 
   # Runs in the background as a LaunchAgent and reads Claude Code's own logs.
